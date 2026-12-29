@@ -25,6 +25,14 @@ categories = ["decoration"]
 tags = ["japanese", "building", "architecture", "furniture", "roofs", "tatami", "port", "dawn-of-time"]
 
 [[versions]]
+version = "0.4.5"
+published = "2026-12-30"
+game = "26.4.1"
+file = "dawnoftime_jp-0.4.5.hmod"
+sha256 = "5123ae06f927f79b977790e25372549f2b59ce08e6df77079580afd1321710ff"
+changelog = """Added 638 recipe unlock advancements (data/dawnoftime_jp/advancement/recipes/*.json) so all recipes automatically unlock and appear in the Survival recipe book when obtaining any ingredient."""
+
+[[versions]]
 version = "0.4.4"
 published = "2026-12-29"
 game = "26.4.1"
