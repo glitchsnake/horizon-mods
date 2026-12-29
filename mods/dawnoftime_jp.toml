@@ -1,0 +1,37 @@
+id = "dawnoftime_jp"
+kind = "native-mod"
+name = "Dawn of Time (Complete Horizon Port)"
+summary = "Complete Horizon port of all 638 Dawn of Time 1.11.0 building blocks (Japanese, Roman, Medieval, German, Persian, Pre-Columbian, Egyptian) with smart clicked-face placement and 638 unique survival recipes."
+description = """
+Complete Horizon port of **all 638 blocks** from Dawn of Time 1.11.0 (MIT License), built as a clean, pure-trait **API 0.2** native mod (**0 mixins**, **0 unsafe**).
+
+### Features
+- **All 638 Blocks:** Japanese, Roman, Medieval, German, Persian, Pre-Columbian, Egyptian, and General architectural sets (tatami, shoji paper walls, sliding doors, roofs, lattices, emblems, futons, lanterns, teapots, mosaics, reliefs, sculptures, columns, and more).
+- **Smart Placement (`BlockPart::state_for_placement`, 0 mixins):** 166 directional blocks snap flush to the clicked wall face, nearest floor/ceiling block edge under the crosshair, or fall back to player yaw.
+- **Exact Hitboxes & Auto-Connecting Parts:** Proper non-occluding shapes/collisions (`occludes: false` on non-cube/protruding models), axis-rotating beams/pergolas/support beams, and auto-connecting paper walls, railings, fences, and walls.
+- **Survival-Ready Crafting & Drops:** **638/638** unique crafting recipe signatures (`0` collisions, `100%` reachable from vanilla items) and **638/638** self-dropping block loot tables.
+- **Multilingual Localization (`639/639` keys each, 0 BOM):** `en_us`, `ru_ru`, `pl_pl`, `pt_br`, `es_es`, `de_de`, `fr_fr`.
+- **Clean Assets:** Zero errors and zero warnings in Horizon resource loading (`2297` block textures).
+
+Original mod: [Dawn of Time](https://modrinth.com/mod/dawn-of-time) by Poulpinou & TheGoldenWorld (MIT).
+"""
+authors = ["Poulpinou", "TheGoldenWorld", "glitchsnake"]
+owners = ["glitchsnake"]
+owner_ids = [204201845]
+license = "MIT"
+source = "https://github.com/glitchsnake/dawnoftime_jp"
+icon = "icons/dawnoftime_jp.png"
+categories = ["decoration", "building", "content"]
+tags = ["japanese", "building", "architecture", "furniture", "roofs", "tatami", "port", "dawn-of-time"]
+
+[[versions]]
+version = "0.4.3"
+published = "2026-12-29"
+game = "26.4.1"
+file = "dawnoftime_jp-0.4.3.hmod"
+sha256 = "82960ca64cee84b227c718fd02533470b811c841d1c92698b7908c5a7bff1b78"
+changelog = """Complete 638-block Horizon port (API 0.2, 0 mixins) targeting Horizon 26.4.1 (0ee5716):
+- Full 639/639 localizations for ru_ru, pl_pl, pt_br, es_es, de_de, fr_fr (0 BOM).
+- Fixed all 157 colliding crafting recipes -> 638/638 unique recipe signatures, 0 collisions, 638/638 reachable from vanilla.
+- Verified 638/638 loot tables (self-drop, rolls=1, 0 issues) and fixed covered_sandstone_wall.json multipart properties (up=true/false).
+- Verified 0 warnings/errors from dawnoftime_jp in Horizon startup logs (2297 block textures)."""
