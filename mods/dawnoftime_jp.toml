@@ -25,13 +25,10 @@ categories = ["decoration"]
 tags = ["japanese", "building", "architecture", "furniture", "roofs", "tatami", "port", "dawn-of-time"]
 
 [[versions]]
-version = "0.4.4"
-published = "2026-12-29"
+version = "0.4.5"
+published = "2026-12-30"
 game = "26.4.1"
-file = "dawnoftime_jp-0.4.4.hmod"
-sha256 = "6c175c3078ce145c279d58147390e4c35f8f40ed7a97e5934219ec00fd3f3473"
-changelog = """Removed/replaced all 49 Mojang-derived textures flagged in review (0 Mojang pixels in package):
-- Deleted 4 exact copies (candle, candle_lit, chain, sandstone_column_top) and rewrote 15 model files to reference minecraft:block/*.
-- Replaced 16 recolours and iron_fancy_lantern_light with fresh procedural original textures matching local average palettes.
-- Cleaned all 29 pasted-piece textures via 4x4 patch matching against vanilla textures (preserving non-vanilla artwork and alpha masks).
-- Verified 638/638 unique recipes, 638/638 self-dropping loot tables, 639/639 keys in 7 languages, 0 warnings/errors in Horizon."""
+file = "dawnoftime_jp-0.4.5.hmod"
+sha256 = "5123ae06f927f79b977790e25372549f2b59ce08e6df77079580afd1321710ff"
+changelog = """Added 638 recipe unlock advancements (data/dawnoftime_jp/advancement/recipes/*.json) so all recipes automatically unlock and appear in the Survival recipe book when obtaining any ingredient.
+Includes all 0.4.4 texture cleanups (0 Mojang textures: 4 exact copies replaced with minecraft:block/* refs, 16 recolours + lantern glow redrawn procedurally, 29 pasted-piece textures cleaned via 4x4 patch matching), 638/638 unique recipes, 638/638 self-dropping loot tables, and 639/639 keys in 7 languages."""
