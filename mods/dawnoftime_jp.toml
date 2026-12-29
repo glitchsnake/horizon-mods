@@ -1,6 +1,6 @@
 id = "dawnoftime_jp"
 kind = "native-mod"
-name = "Dawn of Time (Complete Horizon Port)"
+name = "Dawn of Time"
 summary = "Complete Horizon port of all 638 Dawn of Time 1.11.0 blocks with smart clicked-face placement, 638 unique recipes, and 7 localizations."
 description = """
 Complete Horizon port of **all 638 blocks** from Dawn of Time 1.11.0 (MIT License), built as a clean, pure-trait **API 0.2** native mod (**0 mixins**, **0 unsafe**).
